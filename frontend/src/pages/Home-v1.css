@@ -1,0 +1,158 @@
+.home-container {
+  padding: 30px 40px;
+  background: #E8D9C5;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #670626;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ICON STYLE */
+.title-icon {
+  color: #670626; /* orange premium tone */
+  transition: 0.3s;
+}
+
+/* OPTIONAL HOVER EFFECT */
+.section-title:hover .title-icon {
+  transform: scale(1.15);
+}
+/* WRAPPER */
+.slider-wrapper {
+  position: relative;
+}
+
+
+
+/* SCROLL CONTAINER */
+/* SCROLL CONTAINER */
+.event-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 20px;
+
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* HIDE SCROLLBAR */
+.event-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* DEFAULT CARD (Desktop First) */
+.event-slider > * {
+  flex: 0 0 280px;   /* 👈 fixed nice card size */
+  scroll-snap-align: start;
+  transition: transform 0.3s ease;
+}
+
+/* HOVER (desktop feel) */
+.event-slider > *:hover {
+  transform: scale(1.04);
+}
+
+/* 📱 TABLET */
+@media (max-width: 1024px) {
+  .event-slider > * {
+    flex: 0 0 220px;
+  }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .event-slider {
+    gap: 14px;
+  }
+
+  .event-slider > * {
+    flex: 0 0 75%;   /* 👈 1 card + peek next */
+  }
+}
+
+/* EXTRA SMALL */
+@media (max-width: 480px) {
+  .event-slider > * {
+    flex: 0 0 85%;
+  }
+}
+
+/* BUTTONS */
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.scroll-btn:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* POSITION */
+.scroll-btn.left {
+  left: 5px;
+}
+
+.scroll-btn.right {
+  right: 5px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 20px;
+  }
+
+  .event-slider {
+    padding: 10px 30px;
+  }
+
+  .scroll-btn {
+    width: 32px;
+    height: 32px;
+  }
+}
+.swipe-hint {
+  text-align: center;
+  font-size: 14px;
+  color: #670626;
+  margin-top: 10px;
+  opacity: 0.7;
+}
+.event-slider {
+  cursor: grab;
+}
+
+.event-slider:active {
+  cursor: grabbing;
+}
+.slider-wrapper::before,
+.slider-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 40px;
+  height: 100%;
+  z-index: 5;
+}
+

@@ -1,0 +1,17 @@
+
+online changing-
+vite.config.js
+main.jsx file  
+
+db.php
+
+Admin.jsx
+BookingForm.jsx
+Footer.jsx
+
+
+online db-
+Database:	krishnj_event
+Host:	
+Username:	krishnj_desire
+Password:	XSm88dBZvejqcrgCQ4V9

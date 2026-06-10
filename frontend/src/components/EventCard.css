@@ -1,0 +1,118 @@
+.event-card {
+  width: 280px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #dedfdb;
+  cursor: pointer;
+
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+/* HOVER EFFECT */
+.event-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+}
+
+/* IMAGE */
+.card-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+    background: #f0f3d6;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+ 
+  transition: 0.5s ease;
+}
+
+/* IMAGE ZOOM */
+.event-card:hover img {
+  transform: scale(1.1);
+}
+
+.event-card p {
+  white-space: pre-line;
+  line-height: 1.6;
+  font-size: 13px;
+  color: #555;
+}
+
+/* GRADIENT OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* PRICE BADGE */
+.price {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #6d28d9, #ec4899);
+  color: white;
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* CONTENT */
+.event-content {
+  padding: 14px;
+}
+
+.event-content h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+/* META INFO */
+.meta {
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* BOTTOM ROW */
+.bottom {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* RATING */
+.rating {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* BUTTON */
+.book-btn {
+  background: linear-gradient(135deg, #6d28d9, #ec4899);
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(236, 72, 153, 0.4);
+}
